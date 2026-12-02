@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FunSky</string>
+    <string name="logo_content_description">FunSky লোগো</string>
+    <string name="offline_title">ইন্টারনেট সংযোগ নেই</string>
+    <string name="offline_subtitle">funsky.top লোড করা যাচ্ছে না। অনুগ্রহ করে আপনার ওয়াই-ফাই বা মোবাইল ডেটা সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="offline_waiting">ইন্টারনেট সংযোগের জন্য অপেক্ষা করা হচ্ছে…</string>
+    <string name="offline_restored">সংযোগ ফিরে এসেছে! লোড হচ্ছে…</string>
+    <string name="retry_button">আবার চেষ্টা করুন</string>
+    <string name="download_started">%1$s ডাউনলোড হচ্ছে (Download/FunSky/)</string>
+    <string name="download_completed">Download/FunSky/%1$s এ সেভ হয়েছে</string>
+    <string name="download_failed">%1$s ডাউনলোড করা যায়নি</string>
+    <string name="upload_error">ফাইল বাছাইকারক খোলা যায়নি</string>
+    <string name="choose_file_title">আপলোড করার জন্য ফাইল বেছে নিন</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FunSky",
+  "description": "Fast Android WebView app for funsky.top with custom device-aware PWA User-Agent, dynamic meta theme-color system bars, offline error screen, Download/FunSky/ file manager, seamless uploads, and automatic cache cleanup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
