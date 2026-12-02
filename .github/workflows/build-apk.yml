@@ -23,9 +23,7 @@ jobs:
 
       - name: Generate Gradle Wrapper if missing
         run: |
-          if [ ! -f "./gradlew" ]; then
-            gradle wrapper --gradle-version 8.7 --distribution-type bin
-          fi
+          gradle wrapper --gradle-version 8.10.2 --distribution-type bin
           chmod +x gradlew
 
       - name: Build Release APK
